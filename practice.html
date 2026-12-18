@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishAware | Practice</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>PhishAware</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="learn.html">Learn</a>
+        <a href="practice.html">Practice</a>
+        <a href="quiz.html">Quiz</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <h2>Phishing Detection Practice</h2>
+        <p>Read the sample website addresses and identify the suspicious one.</p>
+    </section>
+
+    <section class="panel">
+        <h2>Example A</h2>
+        <p class="url">https://www.example-bank.com</p>
+        <button onclick="checkAnswer('A')">Select Example A</button>
+    </section>
+
+    <section class="panel">
+        <h2>Example B</h2>
+        <p class="url">http://example-bank.security-login.invalid</p>
+        <button onclick="checkAnswer('B')">Select Example B</button>
+    </section>
+
+    <div id="practice-result" class="result">
+        Select an example to see the result.
+    </div>
+
+    <section class="panel">
+        <h2>Remember</h2>
+        <p>
+            Always inspect website addresses carefully.
+            These are fictional examples for educational practice.
+            This exercise does not scan or verify real websites.
+        </p>
+    </section>
+</main>
+
+<footer>
+    <p>PhishAware | Cybersecurity Awareness Project</p>
+</footer>
+
+</body>
+</html>
